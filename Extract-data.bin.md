@@ -1,8 +1,4 @@
-Welcome to the Throne-of-Knowledge wiki!
-
-# **How To Extract Romfs**
-
-## **Requirements**
+#  **Requirements**
 [Python 2.7](https://www.python.org/download/releases/2.7/)
 
 [extractIndexNum.py](https://cdn.discordapp.com/attachments/604337130650730498/614287569227874314/extractIndexNum.py)
