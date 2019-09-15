@@ -26,4 +26,8 @@
 
 ## .SPKG
 
+## .BAI
+
+## .BSI
+
 ## Text
