@@ -56,7 +56,7 @@ Both files can be found in the update.
   </tr>
   <tr>
     <td>0x00</td>
-    <td>0x04</td>
+    <td>0x08</td>
     <td>Number of entries. If an entry was deleted or added, game will crash on titlescreen
   </tr>
   <tr>
