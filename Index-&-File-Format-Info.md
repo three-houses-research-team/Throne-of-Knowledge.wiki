@@ -1,15 +1,15 @@
 Documented info on file formats can be found [here](https://github.com/three-houses-research-team/010-binary-templates)
 
-## .DCL - G1T container
+## .DCL (G1T container)
 
-## .G1EM - Effects
+## .G1EM - (Effects)
 
-## .G1M - Models
+## .G1M - (Models)
 * 3120-4012
 
 * 30573
 
-## .G1T - Textures
+## .G1T - (Textures)
 
 * 551-552
 
@@ -47,8 +47,8 @@ Documented info on file formats can be found [here](https://github.com/three-hou
 
 ## .SPKG - 
 
-## .BAI - Scripts
+## .BAI - (Scripts)
 
-## .BSI - Dispos
+## .BSI - (Dispos)
 
 ## Text
