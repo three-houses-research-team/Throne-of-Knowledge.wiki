@@ -1,4 +1,4 @@
-Files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written
+The files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written. 
 as 40 30 20 10 in Little Endian.
 # Documentation
 ## INFO0.BIN
@@ -26,7 +26,7 @@ as 40 30 20 10 in Little Endian.
   <tr>
     <td>0x018</td>
     <td>0x08</td>
-    <td>Specify if the file is compressed</td>
+    <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
   </tr>
   <tr>
     <td>0x020</td>
