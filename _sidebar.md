@@ -1,4 +1,4 @@
-* [**Home**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki)
+* [**Home**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/%5BFE3H%5D-ROM-Hacking-Guide)
 * [**Extracting data.bin**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Extracting-data.bin)
 * [**Patching Game**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Patching-Game)
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
