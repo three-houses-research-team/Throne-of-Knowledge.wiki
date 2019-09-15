@@ -16,3 +16,5 @@ G1T are texture files that contain .dds files.
 ## Index
 * 6108 (Character Sheet, Moving Byleth Sprite, Crests)
 * 6109 (Sprite Sheet)
+
+## How To Edit G1Ts
