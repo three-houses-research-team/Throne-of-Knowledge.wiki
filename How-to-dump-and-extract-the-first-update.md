@@ -19,4 +19,4 @@ The game and first update installed
 
     6. Find your .nsp file you dumped and put it somewhere easy to find on your computer.
 
-    7. Open up **NSP-NCA-XCI to Layeredfs** and type in the numbers in this order: _- 2 > 5 > drag and drop nsp file._
+    7. Open up **NSP-NCA-XCI to Layeredfs** and type in the numbers in this order: 2 > 5 > drag and drop nsp file.
