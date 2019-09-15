@@ -1,4 +1,4 @@
-## Documented Info
+## Info
 G1T are texture files that contain .dds files.
 
 ## Tools
