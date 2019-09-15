@@ -3,7 +3,7 @@
 
 [extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py)
 
-Extracted FE3H romfs
+Extracted FE3H romfs (It is assumed you know how to extract the romfs from a NCA)
 
 
 ***
