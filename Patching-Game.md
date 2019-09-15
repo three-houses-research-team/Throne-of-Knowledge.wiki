@@ -50,7 +50,7 @@ Files are read in Big Endian; a byte string is ordered and read from last byte t
   </tr>
   <tr>
     <td>0x08</td>
-    <td>0x01</td>
+    <td>0x08</td>
     <td>Unknown. Probably related to INFO0.BIN</td>
   </tr>
 </table>
