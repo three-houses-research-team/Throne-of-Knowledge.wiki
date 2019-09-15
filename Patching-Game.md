@@ -47,7 +47,7 @@ as 40 30 20 10 in Little Endian.
   </tr>
   <tr>
     <td>0x00</td>
-    <td>0x04</td>
+    <td>0x08</td>
     <td>Number of entries. If an entry was deleted or added, game will crash on titlescreen
   </tr>
   <tr>
