@@ -46,7 +46,7 @@ Files are read in Big Endian; a byte string is ordered and read from last byte t
   <tr>
     <td>0x00</td>
     <td>0x04</td>
-    <td>Number of entries. If an entry was deleted or added, game will crash on titlescreen. <b>Important to update</b>
+    <td>Number of entries. If an entry was deleted or added, game will crash on titlescreen
   </tr>
   <tr>
     <td>0x08</td>
