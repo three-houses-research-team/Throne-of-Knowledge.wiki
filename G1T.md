@@ -1,7 +1,6 @@
 ## Info
-G1T are texture files that contains .dds files.
+G1T are texture files that contain .dds files.
 
-<a href="https://github.com/three-houses-research-team/G1Tool/releases" rel="noopener noreferrer" target="_blank">Test</a>
 ## Tools
 * [G1Tool](https://github.com/three-houses-research-team/G1Tool/releases) (G1T Viewer + DDS Replacer + PNG Exporter)
 * [https://github.com/KillzXGaming/Switch-Toolbox/releases](Switch-Toolbox) (G1T Viewer + DDS Replacer + PNG & DDS Exporter)
