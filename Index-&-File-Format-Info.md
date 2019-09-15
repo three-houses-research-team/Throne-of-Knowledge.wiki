@@ -1,8 +1,8 @@
 Documented info on file formats can be found [here](https://github.com/three-houses-research-team/010-binary-templates)
 
-## .DCL
+## .DCL - G1T container
 
-## .G1EM
+## .G1EM - Effects
 
 ## .G1M - Models
 * 3120-4012
@@ -27,28 +27,28 @@ Documented info on file formats can be found [here](https://github.com/three-hou
 
 * 30575-30769
 
-## .INFO
+## .INFO -
 
-## .KLDM
+## .KLDM -
 
-## .KPS3
+## .KPS3 -
 
-## .KTSC
+## .KTSC -
 
-## .OBJD
+## .OBJD - 
 
-## .RIVER
+## .RIVER - 
 
-## .SARC
+## .SARC -
 
-## .SCEN
+## .SCEN -
 
-## .SLO
+## .SLO -
 
-## .SPKG
+## .SPKG - 
 
-## .BAI
+## .BAI - Scripts
 
-## .BSI
+## .BSI - Dispos
 
 ## Text
