@@ -1,4 +1,6 @@
-Files are read in Big Endian; a byte string is ordered and read from last byte to first byte.
+Files are read in Little Endian; bytes are written from left to right. Basically, something like 10 20 30 40 is written
+as 40 30 20 10 in Little Endian.
+# Documentation
 ## INFO0.BIN
 <table>
   <tr>
@@ -54,3 +56,5 @@ Files are read in Big Endian; a byte string is ordered and read from last byte t
     <td>Unknown</td>
   </tr>
 </table>
+
+# Guide
