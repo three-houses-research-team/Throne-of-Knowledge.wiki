@@ -70,7 +70,7 @@ Both files can be found in the update.
 1. With your edited file that you are going to inject into the game, open up the INFO0.bin in a hex editor and make a new file. In the new file, add 0x20 bytes of 0 or copy and paste [this](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/Entry_Template).
 2. At offset 0x00 of the new file, write the index number of the file you are going to inject in hex. If you don't know how, google hex to decimal. Because the file is read in Little Endian, you have to write the hex value from right to left. 
 
-**For example: I want to inject file 5060.bin. 5060 to hex is 13 C4. I would write it as C4 13 at offset because the file is read in Little Endian.**
+**For example: I want to inject file 5060.bin. 5060 to hex is 13 C4. I would write it as C4 13 at offset 0x00 because the file is read in Little Endian.**
 
 3. At offset 0x09 of the new file, write the file size of the file you are going to inject in hex. Open up the file you're going to inject in your hex editor and do ctrl+a. In HxD at the bottom bar, there is a a section called Length(h):. That is the file size of your file in hex. Once again, write the file size at 0x09 and 0x10 from right to left.
 4. Skip 0x18-0x1F and leave as 0.
