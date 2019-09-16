@@ -19,7 +19,7 @@ Both files can be found in folder patch2 of the latest update.
   <tr>
     <td>0x00</td>
     <td>0x08</td>
-    <td>Index of file being patched/overriden</td>
+    <td>Index of file being patched/overriden in data0.bin</td>
   </tr>
   <tr>
     <td>0x09</td>
