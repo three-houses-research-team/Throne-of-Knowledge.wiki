@@ -1,4 +1,4 @@
-The files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written, as 40 30 20 10 in Little Endian.
+The files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written as 40 30 20 10 in Little Endian.
 
 # Requirements
 * A hex editor like [HxD](https://mh-nexus.de/en/hxd/)
