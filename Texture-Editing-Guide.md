@@ -8,7 +8,7 @@
 
 * [010 Editor ](https://www.sweetscape.com/010editor/)
 
-* Also here is a [list](https://docs.google.com/spreadsheets/d/18bCCrsHwyAU-JSlpvaulVos3j8dtPBr0mDB-vLWib54/edit#gid=1616992074) to find the models you would like to retexture.
+* [Model & Texture List](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/Model_and_Texture_List.txt) Credit: Moonling
 
 ***
 
