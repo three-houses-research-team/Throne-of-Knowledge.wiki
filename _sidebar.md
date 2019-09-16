@@ -5,5 +5,6 @@
 * [**Patching Game**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Patching-Game)
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
-  * [bin.gz](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/bin.gz)
+     * [Texture-Editing](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Texture-Editing-Guide)
+  * [bin.gz](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/.bin.gz)
   * [Text](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Text-Editing)
