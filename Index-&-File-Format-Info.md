@@ -4,7 +4,7 @@ Documented info on file formats can be found [here](https://github.com/three-hou
 
 ## .G1EM - (Effects)
 
-## .G1M.bin.gz - (Models)
+## .G1M.bin.gz - (Model container)
 * 3120-4012
 
 * 30573
