@@ -1,4 +1,5 @@
 Documented info on file formats can be found [here](https://github.com/three-houses-research-team/010-binary-templates)
+[Index List](https://docs.google.com/spreadsheets/d/18bCCrsHwyAU-JSlpvaulVos3j8dtPBr0mDB-vLWib54/edit#gid=1616992074)
 
 ## .DCL - (G1T container)
 
