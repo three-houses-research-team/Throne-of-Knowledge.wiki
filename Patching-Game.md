@@ -37,7 +37,7 @@ Both files can be found in folder patch2 of the latest update.
     <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
   </tr>
   <tr>
-    <td>0x020</td>
+    <td>0x20</td>
     <td>0x100</td>
     <td>Filepath as text string</td>
   </tr>
