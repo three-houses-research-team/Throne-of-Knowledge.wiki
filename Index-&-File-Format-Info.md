@@ -1,13 +1,17 @@
 Documented info on file formats can be found [here](https://github.com/three-houses-research-team/010-binary-templates)
 
-## .DCL (G1T container)
+## .DCL - (G1T container)
 
 ## .G1EM - (Effects)
 
-## .G1M.bin.gz - (Model container)
+## .bin.gz - (Container that contains .g1m, .g2a, .g1t, etc.)
 * 3120-4012
 
 * 30573
+
+## .G2A - (Animations)
+
+## .G1M - (Models)
 
 ## .G1T - (Textures)
 
