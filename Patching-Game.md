@@ -4,7 +4,7 @@ The files are read in Little Endian; the least significant byte is ordered first
 * A hex editor like [HxD](https://mh-nexus.de/en/hxd/) (It is assumed you have basic knowledge of reading hex and using a hex editor)
 * [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
 * [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
-* Latest update installed
+* Latest game update installed on Switch 
 
 Both files can be found in folder patch2 of the latest update.
 
