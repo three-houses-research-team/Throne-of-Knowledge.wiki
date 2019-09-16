@@ -6,3 +6,4 @@
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
   * [G1M.bin.gz](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1M.bin.gz)
+  * [Text](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Text-Editing)
