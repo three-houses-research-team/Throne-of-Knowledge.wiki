@@ -8,7 +8,7 @@
 
 * [010 Editor ](https://www.sweetscape.com/010editor/)
 
-* [Model & Texture List](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/Model_and_Texture_List.txt) Credit: Moonling
+* [Model & Texture List](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/Model_and_Texture_List.txt) Credit: Moonling & Sierra
 
 ***
 
