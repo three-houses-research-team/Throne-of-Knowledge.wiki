@@ -1,6 +1,6 @@
 # Requirements
 
-* [Pack_INFO.py](https://github.com/3096/three-houses-scripts/blob/master/pack_info.py)
+* [Pack_INFO.py](https://github.com/3096/three-houses-scripts/blob/master/pack_info.py) Credit: 3096
 
 * Your Mods, INFO0.bin & INFO2.bin
 
