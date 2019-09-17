@@ -22,7 +22,7 @@ Both files can be found in folder patch2 of the latest update.
     <td>Index of file being <b>overriden</b> in data0.bin</td>
   </tr>
   <tr>
-    <td>0x09</td>
+    <td>0x08</td>
     <td>0x08</td>
     <td>Uncompressed size (bytes) of file</td>
   </tr>
@@ -56,7 +56,7 @@ Both files can be found in folder patch2 of the latest update.
     <td>Index of file being <b>added</b> to data0.bin</td>
   </tr>
   <tr>
-    <td>0x09</td>
+    <td>0x08</td>
     <td>0x08</td>
     <td>Uncompressed size (bytes) of file</td>
   </tr>
