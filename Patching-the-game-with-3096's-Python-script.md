@@ -7,6 +7,15 @@
 * [Python 3.7.4](https://www.python.org/downloads/)
 
 ***
+## Note
+
+_You can name your modded file whatever you like as long as it starts with the **Index number** and **”-“** and any spaces are filled with_ **”_”**
+
+_Example:_ _**3620-BylethM_hair_recolor.bin.gz**_
+
+***
+
+### Guide
 
 1. With all in hand, make a new folder to hold your Pack_INFO.py, mods, INFO0.bin and INFO2.bin.
 
