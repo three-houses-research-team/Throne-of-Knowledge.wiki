@@ -100,7 +100,7 @@ Both files can be found in folder patch2 of the latest update.
 
 **For example: I want to inject file 5060.bin. 5060 to hex is 13 C4. I would write it as C4 13 at offset 0x00 because the file is read in Little Endian.**
 
-3. At offset 0x09 of the new file, write the file size of the file you are going to inject in hex. Open up the file you are going to inject in your hex editor and do ctrl+a. In HxD at the bottom bar, there is a a section called Length(h):. That is the file size of your file in hex. Once again, write the file size at 0x09 and 0x10 from right to left.
+3. At offset 0x08 of the new file, write the file size of the file you are going to inject in hex. Open up the file you are going to inject in your hex editor and do ctrl+a. In HxD at the bottom bar, there is a a section called Length(h):. That is the file size of your file in hex. Once again, write the file size at 0x08 and 0x10 from right to left.
 4. Skip 0x18-0x1F and leave value as 0.
 6. At the end of the entry, paste rom:/XXX/file.ext (XXX being the folder name containing your file you are going to inject and file being the file name with its extension) as a text string or in the decoded text section of HxD (The reason for the root being rom is because the microSD card will be mounted as the rom when applying the patches to the game). To finish, add 0's until offset 0x1F to make the entry 0x120 bytes.
 7. Copy the entire entry of the new file, and at the end of the INFO0.bin, paste the entry.
@@ -108,4 +108,4 @@ Both files can be found in folder patch2 of the latest update.
 9. Save the INFO0.bin in the folder containing the file(s) you are going to inject.
 10. Open INFO2.bin in your hex editor, and at offset 0x00, change the number of entries. Remember, you read it from right to left. So, if it says 32 01, you read it as 01 32. Convert that byte string to decimal and add the number of entries you added to that number or add regularly in hex. Paste that new value in offset 0x00 and save the INFO2.bin.
 11. On your microSD card, paste the folder with your edits in 
-sd:/atmosphere/titles/010055d009f78000/.
+sd:/atmosphere/titles/010055d009f78000/romfs/.
