@@ -34,3 +34,5 @@ _Example:_ _**3620-BylethM_hair_recolor.bin.gz**_
    your **INFO0.bin** and **INFO2.bin** all packaged and ready to be put in: 
    **"\atmosphere\titles\010055D009F78000\romfs\patch(number)"** located on your MicroSD card. Make sure 
    your mods are in your **patch folder** as well.
+
+**IMPORTANT:** Make sure you don’t remove/delete your mods from the **mods folder** unless you do not want a mod as an entry in your **INFO0**.
