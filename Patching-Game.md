@@ -19,7 +19,7 @@ Both files can be found in folder patch2 of the latest update.
   <tr>
     <td>0x00</td>
     <td>0x08</td>
-    <td>Index of file being patched/overriden in data0.bin</td>
+    <td>Index of file being <b>overriden</b> in data0.bin</td>
   </tr>
   <tr>
     <td>0x09</td>
@@ -41,10 +41,41 @@ Both files can be found in folder patch2 of the latest update.
     <td>0x100</td>
     <td>Filepath as text string</td>
   </tr>
-
-
 </table>
 
+## INFO1.BIN
+<table>
+  <tr>
+    <th>Offset Relative To Entry</th>
+    <th>Size</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>0x00</td>
+    <td>0x08</td>
+    <td>Index of file being <b>added</b> to data0.bin</td>
+  </tr>
+  <tr>
+    <td>0x09</td>
+    <td>0x08</td>
+    <td>Uncompressed size (bytes) of file</td>
+  </tr>
+  <tr>
+    <td>0x10</td>
+    <td>0x08</td>
+    <td>Compressed size (bytes) of file</td>
+  </tr>
+  <tr>
+    <td>0x18</td>
+    <td>0x08</td>
+    <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
+  </tr>
+  <tr>
+    <td>0x20</td>
+    <td>0x100</td>
+    <td>Filepath as text string</td>
+  </tr>
+</table>
 
 ## INFO2.BIN
 <table>
@@ -56,12 +87,12 @@ Both files can be found in folder patch2 of the latest update.
   <tr>
     <td>0x00</td>
     <td>0x08</td>
-    <td>Number of entries. If an entry was deleted or added and value was not updated, game will crash on titlescreen
+    <td>Number of entries in INFO0.bin. If an entry was deleted or added and value was not updated, game will crash on titlescreen
   </tr>
   <tr>
     <td>0x08</td>
     <td>0x08</td>
-    <td>Unknown</td>
+    <td>Number of entries in INFO1.bin. If an entry was deleted or added and value was not updated, game will crash on titlescreen</td>
   </tr>
 </table>
 
