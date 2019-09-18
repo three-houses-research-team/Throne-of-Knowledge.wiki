@@ -3,6 +3,7 @@
   * [**Extracting data.bin**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Extracting-data.bin)
   * [**How To Dump And Extract the First Update**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/How-to-dump-and-extract-the-first-update)
 * [**Patching Game**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Patching-Game)
+  * [How to patch using 3096's script.](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Patching-the-game-with-3096's-Python-script)
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
      * [Texture-Editing](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Texture-Editing-Guide)
