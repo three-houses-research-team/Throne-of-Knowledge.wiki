@@ -1,41 +1,30 @@
-# Requirements (Script)
-
-* [Pack_INFO.py](https://github.com/3096/three-houses-scripts) Credit:3096
-
-* Your Mods, INFO0.bin & INFO2.bin and the update files.
+# Requirements
 
 * [Python 3.7.4](https://www.python.org/downloads/)
+* [Patch Folder]https://www.dropbox.com/s/h9xhoj7ygk33kgk/Patch.rar?dl=0) Credits: 3096
+* [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
+* [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
+* Latest game update installed
 
 ***
 ## Note
 
-_You can name your modded file whatever you like as long as it starts with the **Index number** and any spaces are filled with_ **”_”**
-
-_Example:_ _**3620_BylethM_hair_recolor.bin.gz**_
-
+Your mod files can have any name, but the index number **MUST** not be altered, unless doing intentional swaps, testing, etc of similar nature, and must be the first that comes in the name. You can separate the index number of the file with any character besides a number.
 ***
 
-### Guide (Script)
-
-1. With all in hand, make a new folder to hold your Pack_INFO.py, mods, INFO0.bin and INFO2.bin.
-
-2. In the folder run the **pack_INFO.py** once, and it'll make all the folders you need.
-   After you run it there will be a folder named **"original_patches"**. Inside the folder, make a folder 
-   named either **"patch1"** or **"patch2"** depending on which update you're using. Then drop your **INFO0 
-   and INFO2** into your **patch1/2 folder**.
+# Guide
 
 
-3. Back to where your python script is, there should be a folder named romfs. Open it and navigate to the 
-   mods folder and insert any **new mod files** that aren't included in either of the updates in there. 
-   Wherever you have stored or downloaded the extracted update files, copy and paste the patch1/2 folder 
-   from it into the mods folder. 
-   
-   **If the file you edited exists in an update, have it named the same as the update file and put it in 
-   the correct directory as the original.**
+1. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type 
 
+2. You can download the **INFO0.bin** and **INFO2.bin** in [**Requirements**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Script)-Patching#requirements-script), or from the patch folder of the latest update.
 
-4. Run the **pack_INFO.py** and wait for it to finish. When it's done take the entirety of the romfs folder 
-   and copy-paste it inside your title id folder on your microSD card: 
-   **"\atmosphere\titles\010055D009F78000\romfs**
+3. In the **original_patches** folder, rename the patch folder to match the patch folder of the latest update, which is ```patch2``` for update 1.02.
 
-**IMPORTANT:** Make sure you don’t remove/delete your mods from the **mods folder** unless you do not want a mod as an entry in your **INFO0** when you run the script.
+4. Copy **INFO0.bin** and **INFO2.bin** to the patch folder of **original_patches**.
+
+5. Copy your mods you wish to patch to the game to the **mods** folder of the **romfs folder**. (If the file(s) you edited but not have added bytes to exists in the update or an edited INFO0.bin contains the file's filepath, put it in the mods folder as well. If you did add bytes, follow step 3 of [**(Manual) Patching**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Manual)-Patching).)
+
+6. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py```. If you have another version of python installed, type ```py -3 pack_info.py```.
+
+7. Copy eveything inside the **romfs** folder to ```\atmosphere\titles\010055D009F78000\romfs` on your microSD card.
