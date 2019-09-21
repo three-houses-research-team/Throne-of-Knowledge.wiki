@@ -1,7 +1,7 @@
 # Requirements
 
 * [Python 3.7.4](https://www.python.org/downloads/)
-* [Patch Folder]https://www.dropbox.com/s/h9xhoj7ygk33kgk/Patch.rar?dl=0) Credits: 3096
+* [Patch Folder](https://www.dropbox.com/s/h9xhoj7ygk33kgk/Patch.rar?dl=0) Credits: 3096
 * [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
 * [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
 * Latest game update installed
