@@ -102,7 +102,7 @@ Both files can be found in patch folder of the update.
 
 3. At offset 0x08 of the new file, write the file size of the file you are going to inject in hex. Open up the file you are going to inject in your hex editor and do ctrl+a. In HxD at the bottom bar, there is a a section called Length(h):. That is the file size of your file in hex. Once again, write the file size at 0x08 and 0x10 from right to left.
 4. Skip 0x18-0x1F and leave value as 0.
-6. At the end of the entry, paste ```rom:/XXX/file.ext``` (XXX being the folder name containing your file you are going to inject and file being the file name with its extension) as a text string or in the decoded text section of HxD (The reason for the root being rom is because the microSD card will be mounted as the rom when applying the patches to the game). To finish, add 0's until offset 0x1F to make the entry 0x120 bytes.
+6. At the end of the entry, paste ```rom:/XXX/file.ext``` (```XXX``` being the folder name containing your file you are going to inject and ```file.ext``` being the file name with its extension) as a text string or in the decoded text section of HxD (The reason for the root being rom is because the microSD card will be mounted as the rom when applying the patches to the game). To finish, add 0's until offset 0x1F to make the entry 0x120 bytes.
 7. Copy the entire entry of the new file, and at the end of the **INFO0.bin**, paste the entry.
 8. Repeat as necessary, if you are going to add more files.
 9. Save the **INFO0.bin** in the folder containing the file(s) you are going to inject.
