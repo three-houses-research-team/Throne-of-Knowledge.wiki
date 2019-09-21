@@ -1,4 +1,4 @@
-* #  **Requirements**
+#  **Requirements**
 * [Python 2.7](https://www.python.org/download/releases/2.7/)
 
 * [extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py) (Credits: SciresM)
