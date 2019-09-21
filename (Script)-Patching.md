@@ -26,3 +26,5 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 6. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py``` into the command prompt. If you have another version of python installed, type ```py -3 pack_info.py``` instead.
 
 7. Copy eveything inside the **romfs** folder to ```\atmosphere\titles\010055D009F78000\romfs``` on your microSD card.
+
+**IMPORTANT: If you deleted a file in your mods folder and run **pack_info.py**, that file will not be added to the INFO0.bin and will not show up in the game.**
