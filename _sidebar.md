@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki)
 * **Extracting**
   * [**Extracting data.bin**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Extracting-data.bin)
-  * [**How To Dump And Extract the First Update**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/How-to-dump-and-extract-the-first-update)
+  * [**Dump And Extract Update**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-and-Extract-Update)
 * **Patching Game**
   * [(Script) Patch](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Script)-Patching)
   * [(Manual) Patch](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Manual)-Patching)
