@@ -13,7 +13,7 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 # Guide
 
 
-1. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type 
+1. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer, and type ```cmd``` and press enter. 
 
 2. You can download the **INFO0.bin** and **INFO2.bin** in [**Requirements**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Script)-Patching#requirements-script), or from the patch folder of the latest update.
 
