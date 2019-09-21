@@ -1,9 +1,9 @@
-#  **Requirements**
-[Python 2.7](https://www.python.org/download/releases/2.7/)
+* #  **Requirements**
+* [Python 2.7](https://www.python.org/download/releases/2.7/)
 
-[extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py) (Credits: SciresM)
+* [extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py) (Credits: SciresM)
 
-Extracted FE3H romfs (It is assumed you know how to extract the romfs from a NCA)
+* Extracted game romfs (It is assumed you know how to extract the romfs from a NCA)
 
 
 ***
