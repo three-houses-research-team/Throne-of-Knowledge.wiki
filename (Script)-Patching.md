@@ -23,6 +23,6 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 
 5. Copy your mods you wish to patch to the game to the **mods** folder of the **romfs folder**. (If the file(s) you edited but not have added bytes to exists in the update or an edited INFO0.bin contains the file's filepath, put it in the mods folder as well. If you did add bytes, follow step 3 of [**(Manual) Patching**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Manual)-Patching).
 
-6. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py```. If you have another version of python installed, type ```py -3 pack_info.py```.
+6. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py``` into the command prompt. If you have another version of python installed, type ```py -3 pack_info.py``` instead.
 
 7. Copy eveything inside the **romfs** folder to ```\atmosphere\titles\010055D009F78000\romfs``` on your microSD card.
