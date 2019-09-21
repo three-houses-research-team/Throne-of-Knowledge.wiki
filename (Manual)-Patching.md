@@ -1,13 +1,5 @@
 The files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written as 40 30 20 10 in Little Endian.
 
-# Requirements
-* A hex editor like [HxD](https://mh-nexus.de/en/hxd/) (It is assumed you have basic knowledge of reading hex and using a hex editor)
-* [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
-* [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
-* Latest game update installed on Switch 
-
-Both files can be found in folder patch2 of the latest update.
-
 # Documentation
 ## INFO0.BIN
 <table>
@@ -91,7 +83,15 @@ Both files can be found in folder patch2 of the latest update.
   </tr>
 </table>
 
-# Guide To Patching
+# Requirements
+* A hex editor like [HxD](https://mh-nexus.de/en/hxd/) (It is assumed you have basic knowledge of reading hex and using a hex editor)
+* [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
+* [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
+* Latest game update installed
+
+Both files can be found in patch folder of the update.
+
+# Guide
 
 (If you are patching the game with a file already found in the update or an edited INFO0.bin containing the file's filepath, skip to step 11. Make sure your folder has the edited file(s) and INFO0 AND INFO2.)
 
