@@ -6,11 +6,9 @@
 * [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
 * Latest game update installed
 
-***
 ## Note
 
-Your mod files can have any name, but the index number **MUST** not be altered, unless doing intentional swaps, testing, etc of similar nature, and must be the first that comes in the name. You can separate the index number of the file with any character besides a number.
-***
+Your mod files can have any name, but the index number **MUST** be the first that comes in the file name and not altered, unless doing intentional swaps, testing, etc of similar nature. You can separate the index number of the file with any character besides a number.
 
 # Guide
 
