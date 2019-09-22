@@ -22,7 +22,7 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 
 4. Copy your mods you wish to patch to the game to the **mods** folder of the **romfs folder**. If you edited a file found in the update, copy the entire patch folder and paste into the **mods** folder.
 
-5. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py``` into the command prompt. If you have another version of python installed, type ```py -3 pack_info.py``` instead.
+5. In the **Patch** folder, if you have ONLY python 3.7.4 or any 3.0.0 versions installed, double-click the file to run it. If you have a 2.0.0 version installed, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py``` into the command prompt. If you have another version of python installed, type ```py -3 pack_info.py``` instead.
 
 6. Copy eveything inside the **romfs** folder to ```\atmosphere\titles\010055D009F78000\romfs``` on your microSD card.
 
