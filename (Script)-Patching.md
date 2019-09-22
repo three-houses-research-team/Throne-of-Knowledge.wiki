@@ -20,7 +20,7 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 
 3. Copy **INFO0.bin** and **INFO2.bin** to the patch folder of **original_patches**.
 
-4. Copy your mods you wish to patch to the game to the **mods** folder of the **romfs folder**. (If the file(s) you edited but not have added bytes to exists in the update or an edited INFO0.bin contains the file's filepath, put it in the mods folder as well. If you did add bytes, follow step 3 of [**(Hex) Patching**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Hex)-Patching).
+4. Copy your mods you wish to patch to the game to the **mods** folder of the **romfs folder**. If you edited a file found in the update, copy the entire patch folder and paste into the **mods** folder.
 
 5. In the **Patch** folder, run command prompt by clicking the directory bar in Windows Explorer. Type ```cmd``` and press enter. Type ```pack_info.py``` into the command prompt. If you have another version of python installed, type ```py -3 pack_info.py``` instead.
 
