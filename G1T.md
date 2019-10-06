@@ -14,10 +14,10 @@ G1T are containers that contain textures.
 
 ## How To Edit G1Ts (Photoshop)
 
-In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```g1t_to_dds.cmd```. Drop the desired g1t file onto the command prompt and press enter three times. A new folder with the g1t's filename should be in the same directory now with dds files.
+1. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```g1t_to_dds.cmd```. Drop the desired g1t file onto the command prompt and press enter three times. A new folder with the g1t's filename should be in the same directory now with dds files.
 
-Run photoshop and open up the desired dds file you want to edit. Once done editing, click ```File > Save As```. In the ```Save As``` dialog, click the ```Save as type:``` dropdown menu and click ```D3D/DDS (*.DDS; *.DDS)``` and NOT  ```Intel® Texture Works (*.DDS; *.DDS)```. 
+2. Run photoshop and open up the desired dds file you want to edit. Once done editing, click ```File > Save As```. In the ```Save As``` dialog, click the ```Save as type:``` dropdown menu and click ```D3D/DDS (*.DDS; *.DDS)``` and NOT  ```Intel® Texture Works (*.DDS; *.DDS)```. 
 
-In the ```NVIDIA dds Format``` dialog, click the dropdown menu in the same row as the ```Save``` and ```Cancel``` button. Look at the filename of the dds file you are editing, and it should be formatted like ```XXXXX_XXXXXX-YYYY.dds``` with ```XXXXX_XXXXXX``` being the index number and ```YYYY``` being the compression type. Find the compression type of the dds file in the dropdown menu and select it. Press the ```Save``` button.
+3. In the ```NVIDIA dds Format``` dialog, click the dropdown menu in the same row as the ```Save``` and ```Cancel``` button. Look at the filename of the dds file you are editing, and it should be formatted like ```XXXXX_XXXXXX-YYYY.dds``` with ```XXXXX_XXXXXX``` being the index number and ```YYYY``` being the compression type. Find the compression type of the dds file in the dropdown menu and select it. Press the ```Save``` button.
 
-In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```dds_to_g1t.cmd```. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm.
+4. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```dds_to_g1t.cmd```. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm.
