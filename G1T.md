@@ -20,4 +20,4 @@ G1T are containers that contain textures.
 
 3. In the ```NVIDIA dds Format``` dialog, click the dropdown menu in the same row as the ```Save``` and ```Cancel``` button. Look at the filename of the dds file you are editing, and it should be formatted like ```XXXXX_XXXXXX-YYYY.dds``` with ```XXXXX_XXXXXX``` being the index number and ```YYYY``` being the compression type. Find the compression type of the dds file in the dropdown menu and select it. Press the ```Save``` button.
 
-4. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```dds_to_g1t.cmd```. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm.
+4. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```dds_to_g1t.cmd```. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm. The g1t file should now have the edits.
