@@ -7,9 +7,12 @@
 
 ## Note
 
+**Mod Filenames**
+
 Your mod files can have any name, but the index number **MUST** be the first that comes in the file name and not altered, unless doing intentional swaps, testing, etc of similar nature. You can separate the index number of the file with any character besides a number.
 
-How to Run pack_info.py:
+**How to Run pack_info.py:**
+
 If you have ONLY python 3+ versions installed, double-click **pack_info.py** to run it. If you have another lower version installed, run command prompt by clicking the directory bar in Windows Explorer and type ```cmd``` and press enter. In the command prompt, type ```py -3 pack_info.py``` and press enter to run it.
 
 # Applying New Patches
