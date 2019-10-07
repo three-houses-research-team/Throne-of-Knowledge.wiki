@@ -32,7 +32,7 @@ If you have ONLY python 3+ versions installed, double-click **pack_info.py** to 
 
 Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\data\fixed_classdata.bin``` of the update romfs, and I edited it. To apply the edits, I would have the filepath of **fixed_classdata.bin** as ```E:\atmosphere\titles\010055D009F78000\romfs\mods\nx\data\fixed_classdata.bin```.
 
-2. Copy the **INFO0.bin** and *INFO2.bin** found in the same update folder where the edited files came from to ```atmosphere\titles\010055D009F78000\romfs\```.
+2. Copy the **INFO0.bin** and **INFO2.bin** found in the same update folder where the edited files came from to ```atmosphere\titles\010055D009F78000\romfs\```.
 
 # Applying Patches to Existing Files In The Update and New Patches
 
@@ -40,7 +40,7 @@ Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\d
 
 2. In the ```original_patches``` folder, create a new folder named ```patch2```.
 
-3. Copy the **INFO0.bin** and *INFO2.bin** found in the same update folder where the edited files came from to ```original_patches\patch2```.
+3. Copy the **INFO0.bin** and **INFO2.bin** found in the same update folder where the edited files came from to ```original_patches\patch2```.
 
 4. Copy your mods you wish to patch to the game to ```romfs\mods```. If you edited a file found in the update romfs, emulate the filepath of that file.
 
