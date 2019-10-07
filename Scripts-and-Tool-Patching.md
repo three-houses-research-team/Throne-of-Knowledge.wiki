@@ -9,7 +9,7 @@
 
 **Mod Filenames**
 
-Your mod files can have any name, but the index number **MUST** be the first that comes in the file name and not altered, unless doing intentional swaps, testing, etc of similar nature. You can separate the index number of the file with any character besides a number.
+Your mod files can have any name, but the index number **MUST** be the first that comes in the file name and not altered, unless doing intentional swaps, testing, etc of similar nature. Existing files in the update romfs do not need an index number but **MUST** have its filename unedited. You can separate the index number of the file with any character besides a number.
 
 **How to Run pack_info.py:**
 
