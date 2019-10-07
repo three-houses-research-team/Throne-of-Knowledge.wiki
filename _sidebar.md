@@ -5,7 +5,6 @@
 * **Patching Game**
   * [(Script) Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Script)-Patching)
   * [(Hex) Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Hex)-Patching)
-  * [(Tool) Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/(Tool)-Patching)
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
   * [G1M](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1M)
