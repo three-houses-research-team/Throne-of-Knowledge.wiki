@@ -1,1 +1,0 @@
-https://github.com/three-houses-research-team/feth-archive-manager/releases
