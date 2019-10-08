@@ -37,7 +37,7 @@ G1T are containers that contain textures.
   </tr>
 </table>
 
-1. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```g1t_to_dds.cmd```. Drop the desired g1t file onto the command prompt and press enter three times. A new folder with the g1t's filename should be in the same directory now with dds files.
+1. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run **g1t_to_dds.cmd**. Drop the desired g1t file onto the command prompt and press enter three times. A new folder with the g1t's filename should be in the same directory now with dds files.
 
 2. Run photoshop and open up the desired dds file you want to edit. In the ```Load Options``` dialog menu, if it has a checkbox that says ```Load mip-maps into separate layer```, remember that. Do not toggle any of the checkboxes and click the ```OK``` button. 
 
@@ -45,4 +45,4 @@ G1T are containers that contain textures.
 
 4. In the ```NVIDIA dds Format``` dialog, click the dropdown menu in the same row as the ```Save``` and ```Cancel``` button. Select the compression type based on the **Compression Type** table above. In the ```Mip Map Generation``` section, if there was a checkbox that says ```Load mip-maps into separate layer``` in step 2, select ```Generate MIP maps```. If there wasn't, select ```No MIP maps```. Once finished, press the ```Save``` button.
 
-5. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run ```dds_to_g1t.cmd```. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm. The g1t file should now have the edits.
+5. In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run **dds_to_g1t.cmd**. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm. The g1t file should now have the edits.
