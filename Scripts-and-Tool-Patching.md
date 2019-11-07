@@ -3,7 +3,7 @@
 * [Python 3.7.4](https://www.python.org/downloads/)
 * [pack_info.py](https://raw.githubusercontent.com/3096/koeipy/master/pack_info.py) Credits: 3096
 * [FETH Archive Manager](https://github.com/three-houses-research-team/feth-archive-manager/releases) Credits: Raytwo
-* Latest game update installed
+* Latest game update installed on switch
 
 ## Note
 
@@ -15,7 +15,7 @@ Your mod files can have any name, but the index number **MUST** be the first tha
 
 If you have ONLY python 3+ versions installed, double-click **pack_info.py** to run it. If you have another lower version installed, run command prompt by clicking the directory bar in Windows Explorer and type ```cmd``` and press enter. In the command prompt, type ```py -3 pack_info.py``` and press enter to run it.
 
-# Applying New Patches
+# Applying Only New Patches
 
 1. Create a new folder with any desired name with **pack_info.py** and run it. Ignore the error log, and three new folders, ```original_patches``` and ```romfs\mods```, should be created.
 
@@ -29,7 +29,7 @@ If you have ONLY python 3+ versions installed, double-click **pack_info.py** to 
 
 **IMPORTANT: If you deleted a file in your mods folder and run **pack_info.py** again, that file will not be added to the INFO0.bin and will not show up in the game.**
 
-# Applying Edits To Only Existing Files In The Update
+# Applying Patches Only to Existing Files in the Update
 
 1. Create a new folder **patch2** in ```\atmosphere\titles\010055D009F78000\romfs``` of your microSD card. Emulate the filepath of the file(s) you edited in ```\atmosphere\titles\010055D009F78000\romfs```.
 
@@ -37,7 +37,7 @@ Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\d
 
 2. Copy the **INFO0.bin** and **INFO2.bin** found in the same update folder where the edited files came from to ```atmosphere\titles\010055D009F78000\romfs\patch2```.
 
-# Applying Patches to Existing Files In The Update and New Patches
+# Applying Both New Patches and Patches to Existing Files in the Update 
 
 1. Create a new folder with any desired name with **pack_info.py** and run it. Ignore the error log, and three new folders, ```original_patches``` and ```romfs\mods```, should be created.
 
