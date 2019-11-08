@@ -1,1 +1,1 @@
-### **FE3H hacking is currently in it's infancy/investigation phases. As a result, a lot of information and files are not documented and tools haven't been made. If something isn't mentioned here it's likely that information on it does not exist!**
+### **If there's any issues or suggestions for the wiki, submit an issue [here](https://github.com/three-houses-research-team/Throne-of-Knowledge/issues)**
