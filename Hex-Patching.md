@@ -1,7 +1,8 @@
-The files are read in Little Endian; the least significant byte is ordered first and the most significant byte last. Basically, something like 10 20 30 40 is written as 40 30 20 10 in Little Endian.
+## Overview
+Using game's own patching method by creating patch files manually
 
-# Documentation
-## INFO0.BIN
+## Documentation
+### INFO0.BIN
 <table>
   <tr>
     <th>Offset Relative To Entry</th>
@@ -35,7 +36,7 @@ The files are read in Little Endian; the least significant byte is ordered first
   </tr>
 </table>
 
-## INFO1.BIN
+### INFO1.BIN
 <table>
   <tr>
     <th>Offset Relative To Entry</th>
@@ -64,7 +65,7 @@ The files are read in Little Endian; the least significant byte is ordered first
   </tr>
 </table>
 
-## INFO2.BIN
+### INFO2.BIN
 <table>
   <tr>
     <th>Offset</th>
@@ -83,15 +84,16 @@ The files are read in Little Endian; the least significant byte is ordered first
   </tr>
 </table>
 
-# Requirements
+## Requirements
 * A hex editor like [HxD](https://mh-nexus.de/en/hxd/) (It is assumed you have basic knowledge of reading hex and using a hex editor)
 * [INFO0.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO0.bin) (1.02)
 * [INFO2.bin](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/INFO2.bin) (1.02)
 * Latest game update installed
 
-Both files can be found in patch folder of the update.
+## Note
+Game reads files in [little endian](https://www.geeksforgeeks.org/little-and-big-endian-mystery/)
 
-# Guide
+## Guide
 
 (If you are patching the game with a file already found in the update or an edited INFO0.bin containing the file's filepath, skip to step 11. Make sure your folder has the edited file(s) and INFO0 AND INFO2.)
 
