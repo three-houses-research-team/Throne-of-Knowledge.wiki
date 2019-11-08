@@ -16,7 +16,7 @@
 ### Methods
 * Starfall
   * A file redirection layer for Fire Emblem Three Houses
-* Script & Tool Patching
+* [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
   * Using game's own patching method by creating patch files automatically
-* Hex Patching
+* [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
   * Using game's own patching method by creating patch files manually
