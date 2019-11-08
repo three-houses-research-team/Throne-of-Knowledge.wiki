@@ -3,7 +3,7 @@
   * [Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Extract-Game)
   * [Dump And Extract Update](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-and-Extract-Update)
 * **Patching Game**
-  * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Scripts-and-Tool-Patching)
+  * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
   * [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
