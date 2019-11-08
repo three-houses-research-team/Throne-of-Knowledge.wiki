@@ -1,4 +1,7 @@
-# Requirements
+## Overview
+Using game's own patching method by creating patch files automatically
+
+## Requirements
 
 * [Python 3.7.4](https://www.python.org/downloads/)
 * [pack_info.py](https://raw.githubusercontent.com/3096/koeipy/master/pack_info.py) Credits: 3096
