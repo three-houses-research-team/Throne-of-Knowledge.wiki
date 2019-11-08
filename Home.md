@@ -4,7 +4,7 @@
 **FE3H hacking is currently in it's infancy/investigation phases. As a result, a lot of information and files are not documented and tools haven't been made. If something isn't mentioned here it's likely that information on it does not exist!**
 
 ## Getting Started
-
+[Dump and Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game) 
 ## Creating Mods
 ### What Can Be Currently Modded?
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
