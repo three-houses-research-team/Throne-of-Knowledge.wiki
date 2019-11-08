@@ -1,10 +1,22 @@
 # [FE3H] ROM Hacking Guide
 
-## Tools
-* [3096's Scripts & Github](https://github.com/3096/three-houses-scripts) (Credit: 3096)
-* [Randomizer](https://feuniverse.us/t/fire-emblem-three-houses-randomizer/6043) (Credits: Blyvern)
+## Overview
+**FE3H hacking is currently in it's infancy/investigation phases. As a result, a lot of information and files are not documented and tools haven't been made. If something isn't mentioned here it's likely that information on it does not exist!**
 
-## Mods
-* [F!Byleth with Sothis & Jeralt's Hair Color](https://cdn.discordapp.com/attachments/604337130650730498/615340184262672384/010055d009f79006.7z) (Credits: DeathChaos25)
-* [Gender-Locked On Classes Removed](https://cdn.discordapp.com/attachments/604337130650730498/622539300352819216/3H_RemoveGenderLock_Patch102.7z) (Credits: DeathChaos25)
-* [60 FPS Patch](https://gbatemp.net/threads/fire-emblem-three-houses-60-fps-mod.547333/) (Credits: masagrator)
+## Getting Started
+
+## Creating Mods
+### What Can Be Currently Modded?
+* [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
+* [Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/KTSS)
+* Text
+* Some Gamedata (i.e. Characters, Classes, Items)
+
+## Patching Game
+### Methods
+* Starfall
+  * A file redirection layer for Fire Emblem Three Houses
+* Script & Tool Patching
+  * Using game's own patching method by creating patch files automatically
+* Hex Patching
+  * Using game's own patching method by creating patch files manually
