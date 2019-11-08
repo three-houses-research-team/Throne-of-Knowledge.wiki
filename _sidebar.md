@@ -1,4 +1,4 @@
-* [**Home**](https://github.com/three-houses-research-team/Throne-of-Knowledge/)
+* [**Home**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki)
 * [Dump & Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game)
 * **Patching Game**
   * [WIP Starfall]
