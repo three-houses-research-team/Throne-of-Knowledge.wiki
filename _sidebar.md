@@ -8,3 +8,4 @@
 * [**Index & File Format Info**](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
   * [G1T](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
   * [G1M](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1M)
+  * [KTSS](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/KTSS)
