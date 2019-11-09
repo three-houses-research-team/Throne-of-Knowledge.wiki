@@ -12,7 +12,7 @@ Using game's own patching method by creating patch files manually
   <tr>
     <td>0x0</td>
     <td>0x8</td>
-    <td>Index of file being <b>overriden</b> in DATA0.bin</td>
+    <td>Index of file being overriden in DATA0.bin</td>
   </tr>
   <tr>
     <td>0x8</td>
