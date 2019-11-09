@@ -1,10 +1,10 @@
-# Info
+## Info
 G1T are containers that contain textures.
 
-# Tools
+## Tools
 * [G1Tool](https://github.com/three-houses-research-team/G1Tool/releases) (G1T Viewer + PNG Exporter) (Credits: Raytwo)
 * [[Texture Convert] LINKDATA导入导出工具-0.430](https://www.dropbox.com/s/l787alrxzwce4vp/%5BTexture%20Convert%5D%20LINKDATA%E5%AF%BC%E5%85%A5%E5%AF%BC%E5%87%BA%E5%B7%A5%E5%85%B7-0.430.rar?dl=0) (Credits: tianmuxia)
-* A photo editor that can view .dds files with at most DX10+ compression.
+* An image editor that can view .dds files with at most DX10+ compression.
   * GIMP 2.10.12
   * Photoshop
      * [Intel® Texture Works Plugin](https://software.intel.com/en-us/articles/intel-texture-works-plugin)
@@ -20,7 +20,7 @@ In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run **g1t_
 ## Importing Textures (.dds) to G1T 
 In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run **dds_to_g1t.cmd**. Drop the original g1t file onto the command prompt and press enter. Drop the folder containing the dds files and press enter. Press enter to confirm. The g1t file should now have the edits.
 
-## Photo Editors 
+## Image Editors 
 
 ### GIMP
 <table>
