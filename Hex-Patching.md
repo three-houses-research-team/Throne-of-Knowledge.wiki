@@ -27,7 +27,7 @@ Using game's own patching method by creating patch files manually
   <tr>
     <td>0x18</td>
     <td>0x8</td>
-    <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
+    <td>Specify if the file is compressed (0 = uncompressed, 1 = compressed)</td>
   </tr>
   <tr>
     <td>0x20</td>
@@ -56,7 +56,7 @@ Using game's own patching method by creating patch files manually
   <tr>
     <td>0x10</td>
     <td>0x8</td>
-    <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
+    <td>Specify if the file is compressed (0 = uncompressed, 1 = compressed)</td>
   </tr>
   <tr>
     <td>0x18</td>
