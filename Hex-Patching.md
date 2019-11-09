@@ -11,22 +11,22 @@ Using game's own patching method by creating patch files manually
   </tr>
   <tr>
     <td>0x0</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Index of file being <b>overriden</b> in DATA0.bin</td>
   </tr>
   <tr>
-    <td>0x08</td>
-    <td>0x08</td>
+    <td>0x8</td>
+    <td>0x8</td>
     <td>Uncompressed size (bytes) of file</td>
   </tr>
   <tr>
     <td>0x10</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Compressed size (bytes) of file</td>
   </tr>
   <tr>
     <td>0x18</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
   </tr>
   <tr>
@@ -45,17 +45,17 @@ Using game's own patching method by creating patch files manually
   </tr>
   <tr>
     <td>0x0</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Uncompressed size (bytes) of file</td>
   </tr>
   <tr>
-    <td>0x08</td>
-    <td>0x08</td>
+    <td>0x8</td>
+    <td>0x8</td>
     <td>Compressed size (bytes) of file</td>
   </tr>
   <tr>
     <td>0x10</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Specify if the file is compressed. This should be kept 0, and the compressed and uncompressed size the same</td>
   </tr>
   <tr>
@@ -74,12 +74,12 @@ Using game's own patching method by creating patch files manually
   </tr>
   <tr>
     <td>0x0</td>
-    <td>0x08</td>
+    <td>0x8</td>
     <td>Number of entries in INFO0.bin. If an entry was deleted or added and value was not updated, game will crash on titlescreen
   </tr>
   <tr>
-    <td>0x08</td>
-    <td>0x08</td>
+    <td>0x8</td>
+    <td>0x8</td>
     <td>Number of entries in INFO1.bin. If an entry was deleted or added and value was not updated, game will crash on titlescreen</td>
   </tr>
 </table>
