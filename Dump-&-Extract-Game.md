@@ -1,18 +1,5 @@
-#  **Requirements**
-* [Python 2.7](https://www.python.org/download/releases/2.7/)
-
-* [extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py) (Credits: SciresM)
-
-* Extracted game romfs
-***
-1. Place the **extractIndexNum.py** script in the directory with just the data0.bin and data1.bin.
-
-2. Create a new folder with any desired name in the directory.
-
-3. Run the extractIndexNum.py script, and wait until the console has terminated.
-
-
-# Requirements
+# Dump Game
+## Requirements
 
 [nxdumptool v1.1.4](https://github.com/DarkMatterCore/nxdumptool/releases) Credit: DarkMatterCore
 
@@ -34,3 +21,17 @@ The game and first update installed
     6. Find your .nsp file you dumped and put it somewhere easy to find on your computer.
 
     7. Open up **NSP-NCA-XCI to Layeredfs** and type in the numbers in this order: 2 > 5 > drag and drop nsp file.
+
+# Extract Game Files
+##  **Requirements**
+* [Python 2.7](https://www.python.org/download/releases/2.7/)
+
+* [Extract.7z](https://www.dropbox.com/s/c2d3m7b7lell3ba/Extract.7z?dl=0) (Credits: SciresM)
+
+* Extracted game romfs
+***
+1. Create a new folder with any desired name with only **data0.bin** and **data1.bin**. Extract **Extract.7z**, and move its files to the directory with only **data0.bin** and **data1.bin**.
+
+2. Run the **Runme.bat** batch script, and wait until the console has terminated.
+
+3. In the **out** folder is the extracted game files.
