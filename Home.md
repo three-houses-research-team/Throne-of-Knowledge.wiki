@@ -7,8 +7,8 @@
 [Dump and Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game) 
 ## Creating Mods
 ### What Can Be Currently Modded?
-* [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/G1T)
-* [Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/KTSS)
+* [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
+* [Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Sound)
 * Text
 * Some Gamedata (i.e. Characters, Classes, Items)
 
