@@ -30,7 +30,7 @@ The game and first update installed
 
 * Extracted game romfs
 ***
-1. Create a new folder with any desired name with only **data0.bin** and **data1.bin**. Extract **Extract.7z**, and move its files to the directory with only **data0.bin** and **data1.bin**.
+1. Create a new folder with any desired name with only **data0.bin** and **data1.bin**. Extract **Extract.7z**, and move all its files to the directory with only **data0.bin** and **data1.bin**.
 
 2. Run the **Runme.bat** batch script, and wait until the console has terminated.
 
