@@ -1,3 +1,5 @@
+For editing textures, refer to [here](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures/)
+
 # Requirements
 
 * [FFSNT](https://zenhax.com/viewtopic.php?t=7788) Credit: id-daemon
