@@ -10,4 +10,4 @@
   * [Editing Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Sound)
 * [Miscellaneous]
   * [Mods](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
-  * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
+  * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mod-Tools)
