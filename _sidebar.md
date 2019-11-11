@@ -8,4 +8,6 @@
 * Guides
   * [Editing Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
   * [Editing Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Sound)
-* [Mods & Misc.](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods-&-Misc.)
+* [Miscellaneous]
+  * [Mods](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
+  * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
