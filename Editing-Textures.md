@@ -15,7 +15,7 @@
 In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, drag and drop the desired file onto the **Export.bat** batch script. A new folder with the file's filename should be created with .dds files.
 
 ## Importing Textures (.dds)
-In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run the **Import.bat** batch script. Drop the original file onto the command prompt, and press enter. Drop the folder containing the dds files and press enter. The file should now have the edits.
+In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run the **Import.bat** batch script. Drop the original file onto the command prompt, and press enter. Drop the folder containing the .dds files and press enter. The file should now have the edits.
 
 ## Image Editors 
 
