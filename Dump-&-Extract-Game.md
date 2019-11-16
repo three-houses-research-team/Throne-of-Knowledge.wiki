@@ -1,37 +1,41 @@
 # Dump Game
 ## Requirements
 
-[nxdumptool v1.1.4](https://github.com/DarkMatterCore/nxdumptool/releases) Credit: DarkMatterCore
+* [nxdumptool](https://github.com/DarkMatterCore/nxdumptool/releases) (Credits: DarkMatterCore)
 
-[nsp-nca-xci to layeredfs](https://gbatemp.net/threads/extract-nsp-nca-xci-update-all-in-one-tool-for-layeredfs.511156/page-7#post-8735685) Credit: Assasin1990
+* [hactool](https://github.com/SciresM/hactool/releases) (Credits: SciresM)
 
-The game and first update installed
-***
-    
-    1. Download and put the nxdumptool.nro in your **switch** folder in your SD card.
 
-    2. Load up your switch in your CFW and open your Album while holding R then select nxdumptool.
+## Guide
+1. Move **nxdumptool.nro** to the **switch** folder in your microSD card.
 
-    3. In nxdumptool select **Dump SD card / eMMC (NANDUSER) content**. Then, press Y.
+2. Load into CFW on your switch and open the album app while holding R to open **nxdumptool**.
 
-    4. Select **010055D009F78800 v65536 (0.0.1.0) (Update)**. Then start NSP dump process.
+3. In **nxdumptool**
+   * If it's the gamecart version select ``Dump gamecard content`` and select Fire Emblem: Three Houses.
+   * If it's the eShop version select ``Dump SD card / eMMC (NANDUSER) content`` and select Fire Emblem: Three Houses.
 
-    5. Once the process has finished, exit out to home screen and completely turn off your switch and eject your SD card.
+4. Select ``NSP dump``, and if prompted, select "Dump base application NSP".
 
-    6. Find your .nsp file you dumped and put it somewhere easy to find on your computer.
+5. Copy the NSP from your microSD card to the hactool folder. In the hactool folder, click the address bar and type ``cmd`` and press enter. In the command prompt window, type ``hactool -t pfs0 [NSP filepath] --outdir [output folder]`` with [NSP filepath] being the filepath of the NSP and [output folder] the folder that will contain the NCA files.
 
-    7. Open up **NSP-NCA-XCI to Layeredfs** and type in the numbers in this order: 2 > 5 > drag and drop nsp file.
+6. In the [output folder], the main nca's filename is **54104ff3f6939170fad3ca9e9f0240b3.nca**.
 
-# Extract Game Files
+# Extract Romfs + Exefs & Game Files
 ##  **Requirements**
+* [hactool](https://github.com/SciresM/hactool/releases) (Credits: SciresM)
+
 * [Python 2.7](https://www.python.org/download/releases/2.7/)
 
 * [Extract.7z](https://www.dropbox.com/s/c2d3m7b7lell3ba/Extract.7z?dl=0) (Credits: SciresM)
 
-* Extracted game romfs
 ***
-1. Create a new folder with any desired name with only **data0.bin** and **data1.bin**. Extract **Extract.7z**, and move all its files to the directory with only **data0.bin** and **data1.bin**.
+## Guide
 
-2. Run the **Runme.bat** batch script, and wait until the console has terminated.
+1. In the command prompt window, type ```hactool --k keys.txt --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca** [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
 
-3. In the **out** folder is the extracted game files.
+2. In the [romfs] folder, copy **data0.bin** and **data1.bin** only to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the directory with only **data0.bin** and **data1.bin**.
+
+3. Run the **Runme.bat** batch script, and wait until the console has terminated.
+
+4. In the **out** folder is the extracted game files.
