@@ -28,17 +28,17 @@ If you have ONLY python 3+ versions installed, double-click **pack_info.py** to 
 
 4. Copy your mods you wish to patch to the game to ```romfs\mods```.
 
-5. Run **pack_info.py**. In the ```romfs``` folder, copy eveything to ```\atmosphere\titles\010055D009F78000\romfs``` on your microSD card.
+5. Run **pack_info.py**. In the ```romfs``` folder, copy eveything to ```\atmosphere\contents\010055D009F78000\romfs``` on your microSD card.
 
 **IMPORTANT: If you deleted a file in your mods folder and run **pack_info.py** again, that file will not be added to the INFO0.bin and will not show up in the game.**
 
 # Applying Patches Only to Existing Files in the Update
 
-1. Create a new folder **patch2** in ```\atmosphere\titles\010055D009F78000\romfs``` of your microSD card. Emulate the filepath of the file(s) you edited in ```\atmosphere\titles\010055D009F78000\romfs```.
+1. Create a new folder **patch2** in ```\atmosphere\contents\010055D009F78000\romfs``` of your microSD card. Emulate the filepath of the file(s) you edited in ```\atmosphere\contents\010055D009F78000\romfs```.
 
-Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\data\fixed_classdata.bin``` of the update romfs. To apply the edits, I would have the filepath of **fixed_classdata.bin** as ```E:\atmosphere\titles\010055D009F78000\romfs\patch2\nx\data\fixed_classdata.bin```.
+Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\data\fixed_classdata.bin``` of the update romfs. To apply the edits, I would have the filepath of **fixed_classdata.bin** as ```E:\atmosphere\contents\010055D009F78000\romfs\patch2\nx\data\fixed_classdata.bin```.
 
-2. Copy the **INFO0.bin** and **INFO2.bin** found in the same update folder where the edited files came from to ```atmosphere\titles\010055D009F78000\romfs\patch2```.
+2. Copy the **INFO0.bin** and **INFO2.bin** found in the same update folder where the edited files came from to ```atmosphere\contents\010055D009F78000\romfs\patch2```.
 
 # Applying Both New Patches and Patches to Existing Files in the Update 
 
@@ -52,6 +52,6 @@ Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\d
 
 Example: The filepath of **fixed_classdata.bin** is ```C:\Users\User\patch2\nx\data\fixed_classdata.bin``` of the update romfs, and I edited it. To apply the edits, I would have the filepath of **fixed_classdata.bin** as ```C:Users\User\MyMods\romfs\mods\nx\data\fixed_classdata.bin```.
 
-5. Run **pack_info.py**. In the ```romfs``` folder, copy eveything to ```\atmosphere\titles\010055D009F78000\romfs``` on your microSD card.
+5. Run **pack_info.py**. In the ```romfs``` folder, copy eveything to ```\atmosphere\contents\010055D009F78000\romfs``` on your microSD card.
 
 **IMPORTANT: If you deleted a file in your mods folder and run **pack_info.py** again, that file will not be added to the INFO0.bin and will not show up in the game.**
