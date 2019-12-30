@@ -27,14 +27,14 @@
 
 * [Python 2.7](https://www.python.org/download/releases/2.7/)
 
-* [Extract.7z](https://www.dropbox.com/s/c2d3m7b7lell3ba/Extract.7z?dl=0) (Credits: SciresM)
+* [Extract.7z](https://www.dropbox.com/s/c2d3m7b7lell3ba/Extract.7z?dl=0) (Credits: SciresM for extractIndexNum.py)
 
 ***
 ## Guide
 
-1. In the command prompt window, type ``hactool --k keys.txt --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca** [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
+1. In the command prompt window, type ``hactool --k keys.txt --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**, [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
 
-2. In the [romfs] folder, copy **data0.bin** and **data1.bin** only to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the directory with only **data0.bin** and **data1.bin**.
+2. In the [romfs] folder, copy **data0.bin** and **data1.bin** only to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the folder with only **data0.bin** and **data1.bin**. Make sure there are no folders and no other files in that directory other than: **data0.bin, data1.bin, extractIndexNum.py, filelist.csv, Organize_Index.ps1, and Runme.bat**
 
 3. Run the **Runme.bat** batch script, and wait until the console has terminated.
 
