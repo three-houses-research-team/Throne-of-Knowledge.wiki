@@ -39,3 +39,5 @@
 3. Run the **Runme.bat** batch script, and wait until the console has terminated.
 
 4. In the **out** folder is the extracted game files.
+
+Refer to [here](https://docs.google.com/spreadsheets/d/14HT0w3qaRPknzxeHysswVMUfry8J2G_RHY8k48Nmy5w/edit#gid=0) for info on the files.
