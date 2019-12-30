@@ -32,7 +32,7 @@
 ***
 ## Guide
 
-1. In the command prompt window, type ```hactool --k keys.txt --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca** [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
+1. In the command prompt window, type ``hactool --k keys.txt --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca** [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
 
 2. In the [romfs] folder, copy **data0.bin** and **data1.bin** only to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the directory with only **data0.bin** and **data1.bin**.
 
