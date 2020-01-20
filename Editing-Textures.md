@@ -2,7 +2,7 @@
 * [G1Tool](https://github.com/three-houses-research-team/G1Tool/releases) (Credits: Raytwo)
 * [[Texture Convert] LINKDATA导入导出工具-0.430](https://www.dropbox.com/s/5kf72o1jgpeax0x/%5BTexture%20Convert%5D%20LINKDATA%E5%AF%BC%E5%85%A5%E5%AF%BC%E5%87%BA%E5%B7%A5%E5%85%B7-0.430.7z?dl=0) (Credits: tianmuxia)
 * An image editor that can view .dds files with at most DX10+ compression.
-  * GIMP 2.10.12
+  * GIMP 2.10.12+
   * Photoshop
      * [Intel® Texture Works Plugin](https://software.intel.com/en-us/articles/intel-texture-works-plugin)
      * [NVIDIA Texture Tools](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop)
