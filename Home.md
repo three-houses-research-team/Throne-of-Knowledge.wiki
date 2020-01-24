@@ -8,7 +8,7 @@
 ## Creating Mods
 ### What Can Be Currently Modded?
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
-* [Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Sound)
+* [KTSL2ASBIN files](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files)
 * Text
 * Some Gamedata (i.e. Characters, Classes, Items)
 
