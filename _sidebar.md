@@ -7,7 +7,8 @@
 * [Index & File Format Info](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
 * Guides
   * [Editing Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
-  * [Editing Sound](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Sound)
+  * Editing Sound
+      * [Editing KTSL2ASBIN](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files)
 * Miscellaneous
   * [Mods](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
   * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mod-Tools)
