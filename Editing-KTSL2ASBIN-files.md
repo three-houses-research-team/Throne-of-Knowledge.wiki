@@ -5,7 +5,7 @@
 * [KTGCADPCM.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Audio%20related%20format/KTGCADPCM.bt)
 * [dsp.bt](https://raw.githubusercontent.com/Thealexbarney/VGAudio/master/docs/010-editor-templates/dsp.bt) (Credits: Alex Barney)
 * [TXTH file for vgmstream extension](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/.vgmstream.txth)
-* (Optional) VGMToolbox
+* VGMToolbox (Optional)
 
 # Guide
 ## Locating your file
