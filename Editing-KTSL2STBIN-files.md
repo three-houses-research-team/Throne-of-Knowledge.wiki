@@ -2,9 +2,7 @@
 * [VGAudio with KTSS support](https://cdn.discordapp.com/attachments/345670285040680982/642485616365273089/KTSS_converter.7z) (Credits: Raytwo)
 * Foobar with VGMStream extension
 * [KTSR.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Archive%20formats/KTSR.bt)
-* [KTGCADPCM.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Audio%20related%20format/KTGCADPCM.bt)
-* [TXTH file for vgmstream extension](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/.vgmstream.txth)
-* VGMToolbox (Optional)
+* [KTSL2STBIN.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Audio%20related%20format/KTGCADPCM.bt)
 
 # Important note
 For now, this require quite a bit of manual editing, as no tool to make the process less tedious has been made so far.  
@@ -78,7 +76,7 @@ Apply the "KTSR.bt" template on it, and do the following:
 * For "KTSS Offset", you need to specify the offset at which your KTSS file starts in the KTSL2STBIN.
 * For "KTSS Size", specify the "KTSS Section size" from the KTSL2STBIN.
 
-As mentioned at the beginning of this guide, inserting a KTSS with a different size ended up moving every other KTSS in the KTSL2STBIN container.
+As mentioned at the beginning of this guide, inserting a KTSS with a different size ended up moving every other KTSS in the KTSL2STBIN container.  
 This means that for every entry past the one you edited in the KTSL2ASBIN, you'll need to fix the "KTSS Offset" field to indicate the new location of the corresponding KTSS.  
 
 Once you're done, replace the original KTSL2ASBIN using your favorite patching method. (INFO editing, Starfall, Aldebaran, ...)
