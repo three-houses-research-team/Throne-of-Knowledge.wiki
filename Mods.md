@@ -1,6 +1,6 @@
 # Romfs
 ## General
-* [Gender-Locked On Classes Removed](https://cdn.discordapp.com/attachments/604337130650730498/642239413824520193/11-Jobs.bin) (v1.1.0) (Credits: DeathChaos25, Moonling)
+* [Gender-Locked On Classes Removed](https://cdn.discordapp.com/attachments/604337130650730498/642239413824520193/11-Jobs.bin) (v1.1.1) (Credits: DeathChaos25, Moonling)
 
   <img src="https://media.discordapp.net/attachments/604337130650730498/660536742377553930/PotPlayerMini_HoMqgvOTUJ.jpg?width=995&height=559" height="250"></img>
 
