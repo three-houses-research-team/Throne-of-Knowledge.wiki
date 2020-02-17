@@ -6,7 +6,7 @@
 
 # Important note
 For now, this require quite a bit of manual editing, as no tool to make the process less tedious has been made so far.  
-Depending on the total count of entries in the KTSL2ASBIN file, you'd need to quite a lot of offsets ( One fix for each KTSS entry that follows yours )  
+Depending on the total count of entries in the KTSL2ASBIN file, you'd need to fix quite a lot of offsets ( One fix for each KTSS entry that follows yours )  
 It is recommended that you only edit the BGM_DLC.ktsl2stbin file until a tool has been made, as it only contains 2 entries.
 
 # Guide
