@@ -6,8 +6,8 @@
   * Photoshop
      * [Intel® Texture Works Plugin](https://software.intel.com/en-us/articles/intel-texture-works-plugin)
      * [NVIDIA Texture Tools](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop)
-  * Paint.net
-     * [DDS FileType Plus](https://forums.getpaint.net/topic/111731-dds-filetype-plus-2019-05-29/)
+  * Paint.NET 4.2.2+
+     * [(Lower versions) DDS FileType Plus](https://forums.getpaint.net/topic/111731-dds-filetype-plus-2019-05-29/)
 
 # Guide
 
