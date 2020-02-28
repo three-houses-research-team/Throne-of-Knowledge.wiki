@@ -8,6 +8,7 @@
   * [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
 * [Index & File Format Info](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
 * Guides
+  * [Editing Models](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Models)
   * [Editing Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
   * Editing Sound
       * [Editing KTSL2ASBIN](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files)
