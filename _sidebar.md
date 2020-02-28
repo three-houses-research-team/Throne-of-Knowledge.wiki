@@ -1,7 +1,9 @@
 * [Home](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki)
 * [Dump & Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game)
 * Patching Game
-  * [Starfall](https://github.com/three-houses-research-team/Starfall/tree/master/forge)
+  * IPS Patching
+    * [Starfall](https://github.com/three-houses-research-team/Starfall/tree/master/forge)
+    * [Aldebaran](https://github.com/three-houses-research-team/Aldebaran)
   * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
   * [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
 * [Index & File Format Info](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Index-&-File-Format-Info)
