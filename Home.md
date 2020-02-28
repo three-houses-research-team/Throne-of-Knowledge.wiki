@@ -20,6 +20,6 @@
 * [Aldebaran](https://github.com/three-houses-research-team/Aldebaran)
   * A file redirection layer and real-time ID logging for Fire Emblem Three Houses
 * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
-  * Using game's own patching method by creating patch files automatically
+  * Using the game's own patching method by creating the patch files automatically
 * [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
-  * Using game's own patching method by creating patch files manually
+  * Using the game's own patching method by creating the patch files manually
