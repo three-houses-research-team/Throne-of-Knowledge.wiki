@@ -7,6 +7,7 @@
 [Dump and Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game) 
 ## Creating Mods
 ### What Can Be Currently Modded?
+* [Models]()
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
 * [KTSL2ASBIN files](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files) (Audio)
 * Text
@@ -16,6 +17,8 @@
 ### Methods
 * [Starfall](https://github.com/three-houses-research-team/Starfall/tree/master/forge)
   * A file redirection layer for Fire Emblem Three Houses
+* [Aldebaran](https://github.com/three-houses-research-team/Aldebaran)
+  * A file redirection layer and real-time ID logging for Fire Emblem Three Houses
 * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
   * Using game's own patching method by creating patch files automatically
 * [Hex Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Hex-Patching)
