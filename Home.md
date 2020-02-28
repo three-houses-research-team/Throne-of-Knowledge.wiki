@@ -7,7 +7,7 @@
 [Dump and Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game) 
 ## Creating Mods
 ### What Can Be Currently Modded?
-* [Models]()
+* [Models](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Models)
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
 * [KTSL2ASBIN files](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files) (Audio)
 * Text
