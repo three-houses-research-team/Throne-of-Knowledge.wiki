@@ -1,11 +1,11 @@
 **Note: Model editing is very beta and limited in its scope at the moment**
 
-## Tools
+# Tools
 * [FETH Model Tools](https://cdn.discordapp.com/attachments/604337130650730498/681555292676554834/FETH_Model_Tools.zip) (Credits: Dimy & vagonumero13)
 * [Blender](https://www.blender.org/)
 
 
-## Guide
+# Guide
 -drag and drop g1m file on 1.exe to convert triangle strip to triangles. Output will be a new g1m, with all necessary fields replaced.
 
 -drag the latter on 2.exe (vago's tool). A folder will be created with .ib/.vb file (one per submesh). These can be imported and modified in Blender using the plugin found in the zip
