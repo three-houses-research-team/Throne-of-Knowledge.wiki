@@ -20,7 +20,7 @@
 
   <img src="https://pbs.twimg.com/media/EEC41s6XYAAtrI-.jpg:large" height="250"></img>
 
-* [Dark Relics](https://github.com/VelouriasMoon/Dark-Relic-Overhual) (Credits: Moonling)
+* [Dark Relics](https://gamebanana.com/skins/173255) (Credits: Moonling)
 
   <img src="https://66.media.tumblr.com/8213c990d04917682d42d0f5374f4b51/tumblr_pxnhz7IxKW1y0sa97o2_1280.png" height="250"></img>
 
