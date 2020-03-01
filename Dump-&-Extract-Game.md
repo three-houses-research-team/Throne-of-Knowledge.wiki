@@ -33,13 +33,13 @@
 ***
 ## Guide
 
-**Note: If there is a tik fike in the [output folder], open up the file in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey.**
+**Note: If there is a tik fike in the [output folder], open up the file in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey and is needed for step 1. If no tik files was in the [output folder], ignore.**
 
 1. **If there wasn't a tik file in the [output folder]**
 
 In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**
 
-1. **If there wasn't a tik file in the [output folder]**
+1. **If there was a tik file in the [output folder]**
 
 In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [titlekey] being the titlekey hex string, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**
 
