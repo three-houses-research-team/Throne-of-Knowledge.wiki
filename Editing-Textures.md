@@ -117,6 +117,6 @@ In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run the **
 
 3. In the ``Save Configuration`` dialog, under ``Settings``, click the dropdown list and select the compression type based on the table above.
 
-4. In the ``Save Configuration`` dialog, under ``Additional Options``, tick ``Tick Generate Mip Maps``.
+4. In the ``Save Configuration`` dialog, under ``Additional Options``, tick ``Generate Mip Maps``.
 
 5. Once finished, click the ``OK`` button.
