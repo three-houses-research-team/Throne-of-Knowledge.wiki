@@ -33,7 +33,15 @@
 ***
 ## Guide
 
-1. In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**, [romfs] being the folder that will contain the romfs, and [exefs] being the folder that will contain the exefs.
+**Note: If there is a tik fike in the [output folder], open up the file in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey.**
+
+1. **If there wasn't a tik file in the [output folder]**
+
+In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**
+
+1. **If there wasn't a tik file in the [output folder]**
+
+In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [titlekey] being the titlekey hex string, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**
 
 2. In the [romfs] folder, copy only **data0.bin** and **data1.bin** to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the folder with only **data0.bin** and **data1.bin**. Make sure there are no folders and no other files in that directory other than: **data0.bin, data1.bin, extractIndexNum.py, filelist.csv, Organize_Index.ps1, and Runme.bat**
 
