@@ -1,6 +1,6 @@
 * [Home](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki)
 * [Dump & Extract Game](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game)
-* Patching Game
+* Patch Methods
   * IPS Patching
     * [Starfall](https://github.com/three-houses-research-team/Starfall/tree/master/forge)
     * [Aldebaran](https://github.com/three-houses-research-team/Aldebaran)
