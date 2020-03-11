@@ -107,7 +107,7 @@ In the **[Texture Convert] LINKDATA导入导出工具-0.430** folder, run the **
   </tr>
   <tr>
     <td>XXXXX_XXXXXX-ARGB.dds</td>
-    <td>R8G8B8A8 (Linear, A8B8G8R8)</td>
+    <td>B8G8R8A8 (Linear, A8R8G8B8)</td>
   </tr>
 </table>
 
