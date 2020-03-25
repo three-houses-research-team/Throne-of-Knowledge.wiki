@@ -23,7 +23,7 @@
 
 5. Copy the NSP from your microSD card to the hactool folder. In the hactool folder, click the address bar and type ``cmd`` and press enter. In the command prompt window, type ``hactool -t pfs0 [NSP filepath] --outdir [output folder]`` with [NSP filepath] being the filepath of the NSP and [output folder] the folder that will contain the NCA files.
 
-# Extract Romfs & Exefs
+# Extract Romfs & Exefs of Base Game
 ##  **Requirements**
 * [hactool](https://github.com/SciresM/hactool/releases) (Credits: SciresM)
 
@@ -51,7 +51,20 @@ In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --ro
 
 4. In the **out** folder is the extracted game files.
 
+**Note: If you are facing issues, follow these [steps]() instead.
 Refer to [here](https://docs.google.com/spreadsheets/d/14HT0w3qaRPknzxeHysswVMUfry8J2G_RHY8k48Nmy5w/edit#gid=0) for info on the files.
 
+# Extract Romfs & Exefs of DLC
+* [Python 2.7](https://www.python.org/download/releases/2.7/)
+
+* [extractIndexNum.py](https://raw.githubusercontent.com/three-houses-research-team/Throne-of-Knowledge/master/extractIndexNum.py) (Credits: SciresM)
+
+* Extracted game romfs
+## Guide
+1. Place the **extractIndexNum.py** script in the directory with just **data0.bin** and **data1.bin**.
+
+2. Create a new folder with any desired name in the directory.
+
+3. Run the **extractIndexNum.py** script, and wait until the console has terminated. If you have different versions of python installed. Make sure you have your python configured in your system variables. Refer to [this](https://docs.python.org/2/using/windows.html), if you don't know how to configure. Run a command window in the same directory as **extractIndexNum.py** and type ``py -2 extractIndexNum.py`` and press enter.
 ***
 [Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki#patching-game) 
