@@ -19,8 +19,6 @@
 
 5. Copy the NSP from your microSD card to the hactool folder. In the hactool folder, click the address bar and type ``cmd`` and press enter. In the command prompt window, type ``hactool -t pfs0 [NSP filepath] --outdir [output folder]`` with [NSP filepath] being the filepath of the NSP and [output folder] the folder that will contain the NCA files.
 
-6. In the [output folder], the main nca's filename is **54104ff3f6939170fad3ca9e9f0240b3.nca**.
-
 # Extract Romfs & Exefs
 ##  **Requirements**
 * [hactool](https://github.com/SciresM/hactool/releases) (Credits: SciresM)
@@ -33,11 +31,11 @@
 ***
 ## Guide
 
-**Note: If there is a tik fike in the [output folder], open up the file in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey and is needed for step 1. If no tik files was in the [output folder], ignore.**
+**Note: If there is a tik fike in the [output folder], open up the file in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey and is needed for step 1. If no tik file was in the [output folder], ignore.**
 
 1. **If there wasn't a tik file in the [output folder]**
 
-In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of **54104ff3f6939170fad3ca9e9f0240b3.nca**
+In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of the NCA file with the biggest filesize.
 
 1. **If there was a tik file in the [output folder]**
 
