@@ -65,7 +65,7 @@ Refer to [here](https://docs.google.com/spreadsheets/d/14HT0w3qaRPknzxeHysswVMUf
 
 2. Open up the tik file in the [romfs] folder in a hex editor and go to offset 0x180 and copy 16 bytes from that position. That hex string is the titlekey and is needed for step 3.
 
-3. In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [titlekey] being the titlekey hex string, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of the NCA file with the biggest filesize.
+3. In the command prompt window, type ``hactool --k [keys] -titlekey=[titlekey] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [titlekey] being the titlekey hex string, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of the NCA file with the biggest filesize.
 
 4. In the [romfs] folder, copy only **data0.bin** and **data1.bin** to a new folder with any desired name. Place the **extractIndexNum.py** script in the directory with just **data0.bin** and **data1.bin**.
 
