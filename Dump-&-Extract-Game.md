@@ -52,3 +52,6 @@ In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --ro
 4. In the **out** folder is the extracted game files.
 
 Refer to [here](https://docs.google.com/spreadsheets/d/14HT0w3qaRPknzxeHysswVMUfry8J2G_RHY8k48Nmy5w/edit#gid=0) for info on the files.
+
+***
+[Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki#patching-game) 
