@@ -51,7 +51,8 @@ In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --ro
 
 4. In the **out** folder is the extracted game files.
 
-**Note: If you are facing issues, follow these [steps]() instead.
+**Note: If you are facing issues, follow these [steps](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game#extract-romfs--exefs-of-dlc) instead.**
+
 Refer to [here](https://docs.google.com/spreadsheets/d/14HT0w3qaRPknzxeHysswVMUfry8J2G_RHY8k48Nmy5w/edit#gid=0) for info on the files.
 
 # Extract Romfs & Exefs of DLC
