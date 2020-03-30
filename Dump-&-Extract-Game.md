@@ -1,7 +1,3 @@
-# CFW
-* If your switch can boot into CFW, you can skip to the [next section](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game#dump-game)
-* Else, follow this [guide](https://nh-server.github.io/switch-guide/)
-
 # Dump Game
 ## Requirements
 
