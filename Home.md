@@ -14,7 +14,7 @@ Custom Firmware (CFW) is needed for file redirection of the romFS and exeFS, whi
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
 * [KTSL2ASBIN files](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files) (Audio)
 * Text
-* Some Gamedata (i.e. Characters, Classes, Items)
+* Some Gamedata (i.e. Characters, Classes, Items) *Do not use the base game's romfs; use the latest update*
 
 ## Patching Game
 ### Methods
