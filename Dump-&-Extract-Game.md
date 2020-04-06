@@ -1,23 +1,10 @@
 # Dump Game
-## Requirements
-
-* [nxdumptool](https://github.com/DarkMatterCore/nxdumptool/releases) (Credits: DarkMatterCore)
-
+##  **Requirements**
 * [hactool](https://github.com/SciresM/hactool/releases) (Credits: SciresM)
 
-
 ## Guide
-1. Move **nxdumptool.nro** to the **switch** folder in your microSD card.
-
-2. Load into CFW on your switch and open the album app while holding R to open **nxdumptool**.
-
-3. In **nxdumptool**
-   * If it's the gamecart version select ``Dump gamecard content`` and select Fire Emblem: Three Houses.
-   * If it's the eShop version select ``Dump SD card / eMMC (NANDUSER) content`` and select Fire Emblem: Three Houses.
-
-4. Select ``NSP dump``, and if prompted, select "Dump base application NSP".
-
-5. Copy the NSP from your microSD card to the hactool folder. In the hactool folder, click the address bar and type ``cmd`` and press enter. In the command prompt window, type ``hactool -t pfs0 [NSP filepath] --outdir [output folder]`` with [NSP filepath] being the filepath of the NSP and [output folder] the folder that will contain the NCA files.
+1. To dump the base game, DLC, or the update refer to [https://suchmememanyskill.github.io/guides/switchdumpguide/](here)
+2. Copy the NSP from your microSD card to the hactool folder. In the hactool folder, click the address bar and type ``cmd`` and press enter. In the command prompt window, type ``hactool -t pfs0 [NSP filepath] --outdir [output folder]`` with [NSP filepath] being the filepath of the NSP and [output folder] the folder that will contain the NCA files.
 
 # Extract RomFS & ExeFS of Base Game
 ##  **Requirements**
