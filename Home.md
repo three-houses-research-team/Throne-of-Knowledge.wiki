@@ -3,6 +3,9 @@
 ## Overview
 **FE3H hacking is currently in it's infancy/investigation phases. As a result, a lot of information and files are not documented, and tools haven't been made. If something isn't mentioned here, it's likely that information on it does not exist. Join the [server](https://discord.gg/ePGj3BX)!**
 
+## IMPORTANT NOTE
+* If you are looking to mod gamedata (i.e. Characters, Classes, Items), dump the romfs of the update instead. Most gamedata in the base game's romfs is outdated due to being updated in the update.
+
 ## Getting Started
 Custom Firmware (CFW) is needed for file redirection of the romFS and exeFS, which enables ROM editing. 
 * To install CFW on your switch, follow this [guide](https://nh-server.github.io/switch-guide/).
@@ -14,7 +17,7 @@ Custom Firmware (CFW) is needed for file redirection of the romFS and exeFS, whi
 * [Textures](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-Textures)
 * [KTSL2ASBIN files](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files) (Audio)
 * Text
-* Some Gamedata (i.e. Characters, Classes, Items) *Do not use the base game's romfs; use the latest update*
+* Some Gamedata (i.e. Characters, Classes, Items)
 
 ## Patching Game
 ### Methods
