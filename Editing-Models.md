@@ -2,5 +2,7 @@
 
 # Tools
 * [FETH Model Tools](https://cdn.discordapp.com/attachments/604337130650730498/691329849645727744/FETH_Model_tools.zip) (Credits: Dimy & vagonumero13)
+* [Bingzunpacker](https://cdn.discordapp.com/attachments/604337130650730498/700856038261391371/bingzunpacker.py) (Credits: DeathChaos25)
 
 # [Guide](https://cdn.discordapp.com/attachments/604337130650730498/691329884877881455/FETH_model_editing.pdf) (Credits: Dimy)
+1. G1M files are inside KT's binary container. These binary containers containing G1M is located in ``nx/action/models`` (index 3012-4012). For more info on the index of a model, inquire [here](https://github.com/three-houses-research-team/Throne-of-Knowledge/blob/master/Model_and_Texture_List.txt)
