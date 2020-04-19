@@ -24,6 +24,13 @@
 
   <img src="https://66.media.tumblr.com/8213c990d04917682d42d0f5374f4b51/tumblr_pxnhz7IxKW1y0sa97o2_1280.png" height="250"></img>
 
+* [Female Byleth in Edelgard colors (from SSBU)](https://gamebanana.com/skins/176105) (Credits: Natsukashii)
+
+  <img src="https://screenshots.gamebanana.com/img/ss/srends/530-90_5e88f789ed5ce.jpg" height="250"></img>
+
+* [Two-Crested Lorenz](https://gamebanana.com/skins/175542) (Credits: hissingfit)
+
+  <img src="https://screenshots.gamebanana.com/img/ss/srends/530-90_5e6848b751405.jpg" height="250"></img>
 # Exefs
 * [60 FPS Patch](https://gbatemp.net/threads/fire-emblem-three-houses-60-fps-mod.547333/) (v1.2.0) (Credits: masagrator)
 * [Remove Outline](https://gbatemp.net/threads/fire-emblem-three-houses-outline-removal-mod.548930/) (v1.2.0) (Credits: 3096)
