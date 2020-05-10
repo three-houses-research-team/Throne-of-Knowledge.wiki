@@ -30,9 +30,7 @@ In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --ro
 
 2. In the [romfs] folder, copy only **data0.bin** and **data1.bin** to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the folder with only **data0.bin** and **data1.bin**. Make sure there are no folders and no other files in that directory other than: **data0.bin, data1.bin, extractIndexNum.py, and filelist.csv**
 
-3. Run the **extractIndexNum.py** script.
-
-4. In the **out** folder is the extracted game files.
+3. Run the **extractIndexNum.py** script. In the **out** folder is the extracted game files. There are no filenames or filesystem, but if you would like to have a filesystem with names created by the community, run **filelist.py**.
 
 **Note: If you are facing issues, follow these [steps](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dump-&-Extract-Game#extract-romfs--exefs-of-dlc) instead.**
 
