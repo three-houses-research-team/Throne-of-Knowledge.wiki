@@ -28,9 +28,9 @@ In the command prompt window, type ``hactool --k [keys] --romfsdir=[romfs] --exe
 
 In the command prompt window, type `hactool --k [keys] -titlekey=[titlekey] --romfsdir=[romfs] --exefsdir=[exefs] [main NCA filepath]`` with [keys] being the encryption keys file, [titlekey] being the titlekey hex string, [romfs] being the folder that will contain the romfs, [exefs] being the folder that will contain the exefs, and [main NCA filepath] being the filepath of the NCA file with the biggest filesize.
 
-2. In the [romfs] folder, copy only **data0.bin** and **data1.bin** to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the folder with only **data0.bin** and **data1.bin**. Make sure there are no folders and no other files in that directory other than: **data0.bin, data1.bin, extractIndexNum.py, filelist.csv, Organize_Index.ps1, and Runme.bat**
+2. In the [romfs] folder, copy only **data0.bin** and **data1.bin** to a new folder with any desired name. Extract **Extract.7z**, and move all its files to the folder with only **data0.bin** and **data1.bin**. Make sure there are no folders and no other files in that directory other than: **data0.bin, data1.bin, extractIndexNum.py, and filelist.csv**
 
-3. Run the **Runme.bat** batch script, and wait until the console has terminated.
+3. Run the **extractIndexNum.py** script.
 
 4. In the **out** folder is the extracted game files.
 
