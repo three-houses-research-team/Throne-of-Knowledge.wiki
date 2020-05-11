@@ -1,7 +1,7 @@
 **Note: Model editing is very beta and limited in its scope at the moment**
 
 # Tools
-* [FETH Model Tools](https://cdn.discordapp.com/attachments/604337130650730498/691329849645727744/FETH_Model_tools.zip) (Credits: Dimy & vagonumero13)
+* [FETH Model Tools](https://cdn.discordapp.com/attachments/604337130650730498/691329849645727744/FETH_Model_tools.zip) (Credits: Dimy, HealingBrew, & vagonumero13)
 * [Bingzunpacker](https://cdn.discordapp.com/attachments/604337130650730498/700856038261391371/bingzunpacker.py) (Credits: DeathChaos25)
 * [Koeipy Folder](https://github.com/3096/koeipy/tree/master/koeipy) (Credits: 3096)
 * Python 3
