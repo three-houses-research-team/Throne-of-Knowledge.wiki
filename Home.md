@@ -22,7 +22,7 @@ Custom Firmware (CFW) is needed for file redirection of the romFS and exeFS, whi
 ## Patching Game
 ### Methods
 * [Starfall](https://github.com/three-houses-research-team/Starfall/tree/master/forge)
-  * A file redirection layer for Fire Emblem Three Houses
+  * A file redirection layer for Fire Emblem Three Houses (only use if Aldebaran doesn't work)
 * [Aldebaran](https://github.com/three-houses-research-team/Aldebaran)
   * A file redirection layer and real-time ID logging for Fire Emblem Three Houses
 * [Script & Tool Patching](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Script-&-Tool-Patching)
