@@ -12,7 +12,7 @@
 First, you'll have to locate the KTSL2ASBIN file you plan to work with.
 The very first KTSL2ASBIN entry ID is 31010, which corresponds to Male Byleth (Academy era)
 The characters are ordered by ID, so the next one is Edelgard and so on.
-If you want to work with "War era" files, the first ID is 31097.
+If you want to work with "War era" files, the first ID is 31096.
 
 ## Extracting
 There are multiple ways to extract and listen to files packed in a KTSL2ASBIN.
