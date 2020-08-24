@@ -46,7 +46,7 @@ Documented info on file formats can be found [here](https://github.com/three-hou
 ## .SARC -
 Displayed as .arc files. Unpackable via sarctool/Wexos Toolbox
 
-* 30777-30827
+* 30776-30827
 
 ## .SCEN -
 
