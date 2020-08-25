@@ -13,6 +13,7 @@
   * Editing Sound
       * [Editing KTSL2ASBIN](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2ASBIN-files)
       * [Editing KTSL2STBIN](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-KTSL2STBIN-files)
+  * [Editing UI](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Editing-the-UI)
 * Miscellaneous
   * [Mods](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
   * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mod-Tools)
