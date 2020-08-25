@@ -27,6 +27,6 @@ The UI for Fire Emblem: Three Houses utilizes the same type of files as the Nint
 
 Here's a before and after image, for comparison:![At the Dining Hall before applying the patch.](https://i.imgur.com/CRsGeL1.png) ![At the Dining Hall after applying the patch. Area text is centered and noticeably larger.](https://i.imgur.com/55zVcFy.png)
 
-As you can see, there's a bit of cut-off on the **g** in Dining Hall. To fix that, you'd want to edit the `Size` attribute in `abb_area_name.bflyt's` `p_txt_area`, and possibly also `pos_txt`. I hope to see what changes you come up with!
+As you can see, there's a bit of cut-off on the **g** in Dining Hall. To fix that, you'd want to edit the `Size` attribute in `abb_area_name.bflyt's` `p_txt_area`, and possibly also `pos_txt`. Matching your text size changes to the text shadow(`p_txt_shadow`) may also be in order. I hope to see what changes you come up with!
 
 For reference, [this spreadsheet](https://docs.google.com/spreadsheets/d/1sP5OU5i3wgJQNRNWtzNa6RQltpyTwVt89YtrwxQcraY/edit?usp=sharing) can serve as a handy guide for figuring out what .arc files correspond to what UI elements.
