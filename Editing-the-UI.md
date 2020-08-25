@@ -6,6 +6,7 @@ This guide is not comprehensive, and will simply walk you through the process of
 ## Tools
 * [sarc-tool](https://github.com/aboood40091/SARC-Tool/releases/tag/v0.3) (Credit: aboood40091)
 * [Switch Layout Editor](https://github.com/FuryBaguette/SwitchLayoutEditor) (Credit: FuryBaguette)
+* [BNTX-extractor](https://github.com/aboood40091/BNTX-Extractor/releases/tag/v0.4) (Credit: aboood40091) (Not used in this guide)
 
 The UI for Fire Emblem: Three Houses utilizes the same type of files as the Nintendo Switch's UI does. This is likely the case for several other games as well. It makes our life much easier when attempting to create Quality of Life mods affecting the UI, as tools have already been developed to edit these types of elements. Whats more, Three Houses utilizes .SARC files for these elements, which were also used with some WiiU content, and have been previousy made unpackable. In this guide, I'll walk you through a pretty simple modification - moving the text and purple-y cloud that introduces a room to the center of the screen, though still near the bottom. We'll also increase the font size just enough to be readable. By understanding how to make these minor changes, you'll find it much easier to make more impactful ones.
 
@@ -15,7 +16,7 @@ The UI for Fire Emblem: Three Houses utilizes the same type of files as the Nint
 ** `anim` contains the animations that will affect our layout.
 ** `bgsh` contains shader data which will affect the look of our layout. This is currently not editable with the above tools.
 ** `blyt` contains the layout itself.
-** `timg` deals with the texture image used. This is currently not editable with the above tools.
+** `timg` deals with the texture images used. These textures can be extracted and edited using `BNTX-extractor`.
 4. Enter `blyt` and open `abb_area_name.bflyt` in Switch Layout Editor. You should see something like this:![Screenshot of Switch Layout Editor with abb_area_name.bflyt open](https://i.imgur.com/4wWk0WE.png)
 5. If the bottom-left pane is blank, don't worry. Select RootPane or one of its child nodes. This will load in the information, which is distinct to each node. You may also zoom in and out using the slider at the bottom.
 6. Notice the black rectangle near the bottom-left of the boxes in the right pane. This matches up with the room name text whenever you enter a different part of the monastery ingame. Let's move it around a bit, and increase the size of that text. Expand `RootPane` and select `pos_area`, noting that the small square within said rectangle is now red.
