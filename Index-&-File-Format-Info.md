@@ -43,8 +43,8 @@ Documented info on file formats can be found [here](https://github.com/three-hou
 
 ## .RIVER - 
 
-## .SARC -
-Displayed as .arc files. Unpackable via sarctool/Wexos Toolbox
+## .SARC (Container that contains .bflan, .bflyt, and .bntx)
+Displayed as .arc files. Unpackable via sarctool/Wexos Toolbox. Once extracted, files can be edited/Previewed with Switch Layout Editor
 
 * 30776-30827
 
