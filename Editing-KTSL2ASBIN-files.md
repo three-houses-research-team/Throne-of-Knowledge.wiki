@@ -1,5 +1,5 @@
 # Tools
-* [VGAudio with KTSS support](https://cdn.discordapp.com/attachments/345670285040680982/642485616365273089/KTSS_converter.7z) (Credits: Raytwo)
+* [VGAudio with KTSS support](https://cdn.discordapp.com/attachments/345670285040680982/642485616365273089/KTSS_converter.7z) (VGAudio by Alex Barney, KTSS format implementation by Raytwo)
 * Foobar with VGMStream extension
 * [KTSR.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Archive%20formats/KTSR.bt)
 * [KTGCADPCM.bt](https://github.com/three-houses-research-team/010-binary-templates/blob/master/Audio%20related%20format/KTGCADPCM.bt)
