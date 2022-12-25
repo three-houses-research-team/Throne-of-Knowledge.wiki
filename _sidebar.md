@@ -17,4 +17,4 @@
 * Miscellaneous
   * [Mods](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mods)
   * [Mod Tools](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Mod-Tools)
-* [Dawnbomb's 3H Yuzu Modding guide(https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dawnbomb's-Yuzu-3H-Modding-Guide)
+* [Dawnbomb's 3H Yuzu Modding guide](https://github.com/three-houses-research-team/Throne-of-Knowledge/wiki/Dawnbomb's-Yuzu-3H-Modding-Guide)
